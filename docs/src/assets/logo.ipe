@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE ipe SYSTEM "ipe.dtd">
 <ipe version="70218" creator="Ipe 7.3.1">
-<info created="D:20261213174407" modified="D:20261218203744"/>
+<info created="D:20261213174407" modified="D:20261218213941"/>
 <ipestyle name="basic">
 <symbol name="arrow/arc(spx)">
 <path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
@@ -347,10 +347,10 @@ h
 <text matrix="1 0 0 1 0 -16" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_1</text>
 <text matrix="1 0 0 1 128 -16" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_1</text>
 <text matrix="1 0 0 1 64 -112" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_1</text>
-<text matrix="1 0 0 1 -12 44" transformations="translations" pos="192 704" stroke="black" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{12}</text>
-<text matrix="1 0 0 1 76 -12" transformations="translations" pos="192 704" stroke="black" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{21}</text>
-<text matrix="1 0 0 1 144 -44" transformations="translations" pos="192 704" stroke="black" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{23}</text>
-<text matrix="1 0 0 1 0 -76" transformations="translations" pos="192 704" stroke="black" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{31}</text>
+<text matrix="1 0 0 1 -12 44" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{12}</text>
+<text matrix="1 0 0 1 76 -12" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{21}</text>
+<text matrix="1 0 0 1 144 -44" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{23}</text>
+<text matrix="1 0 0 1 0 -76" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{31}</text>
 <path stroke="julia blue" pen="ultrafat" arrow="normal/normal">
 315.077 672.381 m
 104 0 0 -104 216 704 283.293 624.706 a
@@ -363,7 +363,7 @@ h
 293.729 685.729 m
 90.5097 0 0 -90.5097 256 768 218.271 685.729 a
 </path>
-<text matrix="1 0 0 1 152 44" transformations="translations" pos="192 704" stroke="black" type="label" width="70.824" height="11.014" depth="3.59" halign="center" valign="center" size="Large" style="math">x^+ = r_{23}(x)</text>
-<text matrix="1 0 0 1 -36 -44" transformations="translations" pos="192 704" stroke="black" type="label" width="70.824" height="11.014" depth="3.59" halign="center" valign="center" size="Large" style="math">x^+ = r_{31}(x)</text>
+<text matrix="1 0 0 1 152 44" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="70.824" height="11.014" depth="3.59" halign="center" valign="center" size="Large" style="math">x^+ = r_{23}(x)</text>
+<text matrix="1 0 0 1 -36 -44" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="70.824" height="11.014" depth="3.59" halign="center" valign="center" size="Large" style="math">x^+ = r_{31}(x)</text>
 </page>
 </ipe>
