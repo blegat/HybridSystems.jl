@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE ipe SYSTEM "ipe.dtd">
 <ipe version="70218" creator="Ipe 7.3.1">
-<info created="D:20261213174407" modified="D:20261218213941"/>
+<info created="D:20261213174407" modified="D:20261219173716"/>
 <ipestyle name="basic">
 <symbol name="arrow/arc(spx)">
 <path stroke="sym-stroke" fill="sym-stroke" pen="sym-pen">
@@ -345,8 +345,8 @@ h
 <text matrix="1 0 0 1 128 8" transformations="translations" pos="192 704" stroke="black" type="label" width="58.19" height="10.756" depth="3.59" halign="center" valign="center" size="Large" style="math">\dot x = f_2(x)</text>
 <text matrix="1 0 0 1 64 -88" transformations="translations" pos="192 704" stroke="black" type="label" width="58.19" height="10.756" depth="3.59" halign="center" valign="center" size="Large" style="math">\dot x = f_3(x)</text>
 <text matrix="1 0 0 1 0 -16" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_1</text>
-<text matrix="1 0 0 1 128 -16" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_1</text>
-<text matrix="1 0 0 1 64 -112" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_1</text>
+<text matrix="1 0 0 1 128 -16" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_2</text>
+<text matrix="1 0 0 1 64 -112" transformations="translations" pos="192 704" stroke="black" type="label" width="38.808" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal I_3</text>
 <text matrix="1 0 0 1 -12 44" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{12}</text>
 <text matrix="1 0 0 1 76 -12" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{21}</text>
 <text matrix="1 0 0 1 144 -44" transformations="translations" pos="192 704" stroke="darkgray" type="label" width="44.511" height="9.805" depth="2.15" halign="center" valign="center" size="Large" style="math">x \in \mathcal G_{23}</text>
